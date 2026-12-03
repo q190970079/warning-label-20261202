@@ -2,7 +2,7 @@
 
 import os
 
-ENTRY = "WARNING: Contains one human who wins every shower argument and goes blank when it counts."
+ENTRY = 'WARNING: This human says "on my way" from the sofa, then gets ready as if the lie created urgency.'
 
 
 def main():
